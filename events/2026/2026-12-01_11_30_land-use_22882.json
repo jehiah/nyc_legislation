@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22882_A_Committee_on_Land_Use_26-12-01_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22882_M_Committee_on_Land_Use_26-12-01_Meeting_Minutes.pdf",
   "Comment": "VOTE*",
+  "VideoPath": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-3_261201-113639.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22882&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,31 +21,191 @@
       "GUID": "4B29BD1E-CEDE-4636-80F6-735669E0FB7B",
       "Title": "Application number G 260008 SCQ (New, Approximately 972-Seat Intermediate School) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 972-seat intermediate school facility, located at 43-58 11th Street (Block 453, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 30.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 2,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Land Use Application was Hearing Held by Committee",
       "MatterID": 79805,
       "MatterFile": "LU 0164-2026",
       "MatterName": "Landmarks, New, Approximately 972-Seat Intermediate School, Queens (G 260008 SCQ).",
       "MatterType": "Land Use Application",
-      "MatterStatus": "Laid Over in Committee",
-      "LastModified": "2026-11-30T18:39:34.95Z"
+      "MatterStatus": "Companion Pending Approval by Council",
+      "LastModified": "2026-12-01T17:20:57.04Z"
     },
     {
       "ID": 444883,
       "GUID": "35CE6EBF-FC9D-4900-B0CA-8C66CC11D9E9",
       "Title": "Application number G 260009 SCQ (New, Approximately 676-Seat High School With District 75 Program) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 676-seat high school facility, located at 47-51 33rd Street (Block 251, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 24.",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
+      "MinutesSequence": 4,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Land Use Application was Hearing Held by Committee",
       "MatterID": 79806,
       "MatterFile": "LU 0165-2026",
       "MatterName": "Landmarks, New, Approximately 676-Seat High School With District 75 Program, Queens (G 260009 SCQ).",
       "MatterType": "Land Use Application",
-      "MatterStatus": "Laid Over in Committee",
-      "LastModified": "2026-11-30T18:39:53.227Z"
+      "MatterStatus": "Companion Pending Approval by Council",
+      "LastModified": "2026-12-01T17:21:26.49Z"
+    },
+    {
+      "ID": 444904,
+      "GUID": "0A67077F-8768-4F99-A016-131DA47CB694",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7794,
+          "Slug": "kevin-c-riley",
+          "FullName": "Kevin C. Riley",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7804,
+          "Slug": "shaun-abreu",
+          "FullName": "Shaun Abreu",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 40
+        },
+        {
+          "ID": 7864,
+          "Slug": "chris-banks",
+          "FullName": "Chris Banks",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7796,
+          "Slug": "selvena-n-brooks-powers",
+          "FullName": "Selvena N. Brooks-Powers",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 70
+        },
+        {
+          "ID": 7813,
+          "Slug": "tiffany-l-caban",
+          "FullName": "Tiffany L. Cabán",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7833,
+          "Slug": "david-m-carr",
+          "FullName": "David M. Carr",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7895,
+          "Slug": "elsie-encarnacion",
+          "FullName": "Elsie Encarnación",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7785,
+          "Slug": "farah-n-louis",
+          "FullName": "Farah N. Louis",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 160
+        },
+        {
+          "ID": 7823,
+          "Slug": "chi-a-osse",
+          "FullName": "Chi A. Ossé",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 180
+        },
+        {
+          "ID": 7866,
+          "Slug": "yusef-salaam",
+          "FullName": "Yusef Salaam",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 200
+        },
+        {
+          "ID": 7897,
+          "Slug": "justin-e-sanchez",
+          "FullName": "Justin E. Sanchez",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 220
+        },
+        {
+          "ID": 7898,
+          "Slug": "shanel-thomas-henry",
+          "FullName": "Shanel Thomas-Henry",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 240
+        },
+        {
+          "ID": 7867,
+          "Slug": "susan-zhuang",
+          "FullName": "Susan Zhuang",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 260
+        }
+      ],
+      "LastModified": "2026-12-01T17:18:41.26Z"
+    },
+    {
+      "ID": 444905,
+      "GUID": "C344C20C-7BF2-4F83-B612-EFE951CAB970",
+      "Title": "Application number G 260008 SCQ (New, Approximately 972-Seat Intermediate School) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 972-seat intermediate school facility, located at 43-58 11th Street (Block 453, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 30.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 3,
+      "Version": "*",
+      "ActionID": 5034,
+      "ActionName": "Approved by Committee with Companion Resolution",
+      "ActionText": "A motion was made that this Land Use Application be Approved by Committee with Companion Resolution approved by Roll Call.",
+      "PassedFlag": 1,
+      "PassedFlagName": "Pass",
+      "MatterID": 79805,
+      "MatterFile": "LU 0164-2026",
+      "MatterName": "Landmarks, New, Approximately 972-Seat Intermediate School, Queens (G 260008 SCQ).",
+      "MatterType": "Land Use Application",
+      "MatterStatus": "Companion Pending Approval by Council",
+      "LastModified": "2026-12-01T17:21:20.7Z"
+    },
+    {
+      "ID": 444906,
+      "GUID": "2932184B-D12F-48CB-8941-FFB16C71C6AD",
+      "Title": "Application number G 260009 SCQ (New, Approximately 676-Seat High School With District 75 Program) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 676-seat high school facility, located at 47-51 33rd Street (Block 251, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 24.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 5,
+      "Version": "*",
+      "ActionID": 5034,
+      "ActionName": "Approved by Committee with Companion Resolution",
+      "ActionText": "A motion was made that this Land Use Application be Approved by Committee with Companion Resolution approved by Roll Call.",
+      "PassedFlag": 1,
+      "PassedFlagName": "Pass",
+      "MatterID": 79806,
+      "MatterFile": "LU 0165-2026",
+      "MatterName": "Landmarks, New, Approximately 676-Seat High School With District 75 Program, Queens (G 260009 SCQ).",
+      "MatterType": "Land Use Application",
+      "MatterStatus": "Companion Pending Approval by Council",
+      "LastModified": "2026-12-01T17:21:41.513Z"
     }
   ],
   "AgendaLastPublished": "2026-11-30T18:39:58.143Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-30T18:39:58.173Z"
+  "MinutesLastPublished": "2026-12-01T17:21:47.21Z",
+  "LastModified": "2026-12-01T17:21:47.287Z"
 }
