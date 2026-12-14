@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22856_A_Committee_on_Hospitals_26-12-11_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22856_M_Committee_on_Hospitals_26-12-11_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Health and the Committee on Technology",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-3_261211-100904.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22856&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,26 +21,190 @@
       "GUID": "FEC5FB6F-5AE7-43A3-BB7C-B7351655475C",
       "Title": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79753,
       "MatterFile": "T2026-2800",
       "MatterName": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-12-04T22:00:07.607Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T18:19:54.39Z"
     },
     {
       "ID": 443999,
       "GUID": "93E31A85-5981-4F51-AD37-FBAEE74FECE9",
       "Title": "Jointly with the Committee on Health and the Committee on Technology",
+      "AgendaSequence": 4,
+      "MinutesSequence": 9,
+      "Version": "",
+      "LastModified": "2026-12-11T18:20:36.797Z"
+    },
+    {
+      "ID": 445196,
+      "GUID": "2D34D85F-8AC3-4BDA-9EA7-C1707A10A7FB",
+      "Title": "Resolution calling on the Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program",
       "AgendaSequence": 2,
+      "MinutesSequence": 5,
+      "Version": "*",
+      "AgendaNote": "Preconsidered",
+      "ActionID": 15,
+      "ActionName": "Hearing on P-C Item by Comm",
+      "ActionText": "This Resolution was Hearing on P-C Item by Comm",
+      "MatterID": 79935,
+      "MatterFile": "T2026-2982",
+      "MatterName": "Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program.",
+      "MatterType": "Resolution",
+      "LastModified": "2026-12-11T18:20:18.613Z"
+    },
+    {
+      "ID": 445284,
+      "GUID": "CF87A3F6-DAF1-4D0D-8355-4E945C852AF7",
+      "Title": "Resolution calling on the United States Congress to pass and the President to sign H.R. 11193, known as the Patients Before Algorithms Act",
+      "AgendaSequence": 3,
+      "MinutesSequence": 7,
+      "Version": "*",
+      "AgendaNote": "Preconsidered",
+      "ActionID": 15,
+      "ActionName": "Hearing on P-C Item by Comm",
+      "ActionText": "This Resolution was Hearing on P-C Item by Comm",
+      "MatterID": 79952,
+      "MatterFile": "T2026-2999",
+      "MatterName": "Patients Before Algorithms Act (H.R. 11193).",
+      "MatterType": "Resolution",
+      "LastModified": "2026-12-11T18:20:50.22Z"
+    },
+    {
+      "ID": 445331,
+      "GUID": "6BF1D886-956C-4AFF-86E8-FE44AC1A83BE",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7829,
+          "Slug": "mercedes-narcisse",
+          "FullName": "Mercedes Narcisse",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7896,
+          "Slug": "shirley-aldebol",
+          "FullName": "Shirley Aldebol",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7796,
+          "Slug": "selvena-n-brooks-powers",
+          "FullName": "Selvena N. Brooks-Powers",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7893,
+          "Slug": "harvey-d-epstein",
+          "FullName": "Harvey D. Epstein",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 81
+        },
+        {
+          "ID": 7810,
+          "Slug": "amanda-c-farias",
+          "FullName": "Amanda C. Farías",
+          "ValueID": 46,
+          "Value": "Medical",
+          "Sort": 100
+        },
+        {
+          "ID": 7821,
+          "Slug": "jennifer-gutierrez",
+          "FullName": "Jennifer Gutiérrez",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7808,
+          "Slug": "pierina-ana-sanchez",
+          "FullName": "Pierina Ana Sanchez",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 140
+        }
+      ],
+      "LastModified": "2026-12-11T18:19:40.243Z"
+    },
+    {
+      "ID": 445332,
+      "GUID": "CE419761-083E-48A9-9C89-769A75E0F22E",
+      "Title": "",
+      "AgendaSequence": 0,
       "MinutesSequence": 2,
       "Version": "",
-      "LastModified": "2026-12-04T21:59:45.027Z"
+      "MinutesNote": "Other Council Members Attending: Schulman, De La Rosa, Ariola, Hanif, Felder, Marte and Wilson ",
+      "LastModified": "2026-12-11T18:18:24Z"
+    },
+    {
+      "ID": 445333,
+      "GUID": "D4874CD0-6F0B-41E0-B458-F2C27B12482A",
+      "Title": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79753,
+      "MatterFile": "T2026-2800",
+      "MatterName": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T18:20:03.133Z"
+    },
+    {
+      "ID": 445334,
+      "GUID": "E3CFC8BC-BC4C-45D3-9A2B-42965719273E",
+      "Title": "Resolution calling on the Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program",
+      "AgendaSequence": 0,
+      "MinutesSequence": 6,
+      "Version": "*",
+      "ActionID": 5018,
+      "ActionName": "P-C Item Laid Over by Comm",
+      "ActionText": "This Resolution was P-C Item Laid Over by Comm",
+      "MatterID": 79935,
+      "MatterFile": "T2026-2982",
+      "MatterName": "Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program.",
+      "MatterType": "Resolution",
+      "LastModified": "2026-12-11T18:20:29.07Z"
+    },
+    {
+      "ID": 445335,
+      "GUID": "01B44B5C-BAA5-4F91-9DF7-D6E2CB6A40F6",
+      "Title": "Resolution calling on the United States Congress to pass and the President to sign H.R. 11193, known as the Patients Before Algorithms Act",
+      "AgendaSequence": 0,
+      "MinutesSequence": 8,
+      "Version": "*",
+      "ActionID": 5018,
+      "ActionName": "P-C Item Laid Over by Comm",
+      "ActionText": "This Resolution was P-C Item Laid Over by Comm",
+      "MatterID": 79952,
+      "MatterFile": "T2026-2999",
+      "MatterName": "Patients Before Algorithms Act (H.R. 11193).",
+      "MatterType": "Resolution",
+      "LastModified": "2026-12-11T18:21:12.867Z"
     }
   ],
-  "AgendaLastPublished": "2026-12-04T22:00:13.237Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-12-04T22:00:13.303Z"
+  "AgendaLastPublished": "2026-12-10T19:34:43.117Z",
+  "MinutesLastPublished": "2026-12-11T18:21:19.463Z",
+  "LastModified": "2026-12-11T18:21:19.58Z"
 }

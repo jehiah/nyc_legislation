@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22903_A_Committee_on_Women_and_Gender_Equity_26-12-10_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22903_M_Committee_on_Women_and_Gender_Equity_26-12-10_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Public Housing.",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-1_261210-100640.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22903&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,26 +21,108 @@
       "GUID": "4E8951A1-1198-437D-BA4B-BC1274971352",
       "Title": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79852,
       "MatterFile": "T2026-2899",
       "MatterName": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-23T16:11:18.697Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-10T22:46:15.793Z"
     },
     {
       "ID": 444724,
       "GUID": "3680C5AC-54E6-4C63-BB29-DFB64B835D7A",
       "Title": "Jointly with the Committee on Public Housing",
       "AgendaSequence": 2,
+      "MinutesSequence": 5,
+      "Version": "",
+      "LastModified": "2026-12-10T22:46:06.263Z"
+    },
+    {
+      "ID": 445300,
+      "GUID": "14FCDEA6-25F5-4F4D-9684-BD13AE1D3EC4",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7810,
+          "Slug": "amanda-c-farias",
+          "FullName": "Amanda C. Farías",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7896,
+          "Slug": "shirley-aldebol",
+          "FullName": "Shirley Aldebol",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7821,
+          "Slug": "jennifer-gutierrez",
+          "FullName": "Jennifer Gutiérrez",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7901,
+          "Slug": "kayla-santosuosso",
+          "FullName": "Kayla Santosuosso",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7818,
+          "Slug": "lynn-c-schulman",
+          "FullName": "Lynn C. Schulman",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 100
+        }
+      ],
+      "LastModified": "2026-12-10T22:45:59.73Z"
+    },
+    {
+      "ID": 445301,
+      "GUID": "56DA78B9-3320-4C3A-B46A-A7532CD9743B",
+      "Title": "",
+      "AgendaSequence": 0,
       "MinutesSequence": 2,
       "Version": "",
-      "LastModified": "2026-11-20T17:37:02.28Z"
+      "MinutesNote": "Other Council Members Attending: Banks, Marte, Mealy, Encarnación, and Restler",
+      "LastModified": "2026-12-10T22:44:12.117Z"
+    },
+    {
+      "ID": 445302,
+      "GUID": "AA80596E-D11D-452E-966F-6DDA1E524D07",
+      "Title": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79852,
+      "MatterFile": "T2026-2899",
+      "MatterName": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-10T22:46:30.747Z"
     }
   ],
   "AgendaLastPublished": "2026-11-23T16:06:08.187Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-23T16:06:08.31Z"
+  "MinutesLastPublished": "2026-12-10T22:46:38.253Z",
+  "LastModified": "2026-12-10T22:46:38.283Z"
 }

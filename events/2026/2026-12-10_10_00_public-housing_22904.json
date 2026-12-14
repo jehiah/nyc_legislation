@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22904_A_Committee_on_Public_Housing_26-12-10_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22904_M_Committee_on_Public_Housing_26-12-10_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Women and Gender Equity",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-1_261210-100640.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22904&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,26 +21,124 @@
       "GUID": "3F9DF645-AD95-4BDF-831C-D0A5D96B3D4A",
       "Title": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79853,
       "MatterFile": "T2026-2900",
       "MatterName": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-23T16:06:33.1Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-10T23:04:01.567Z"
     },
     {
       "ID": 444726,
       "GUID": "1C968369-800F-4211-A59F-FEF722C49A30",
       "Title": "Jointly with the Committee on Women and Gender Equity",
       "AgendaSequence": 2,
+      "MinutesSequence": 5,
+      "Version": "",
+      "LastModified": "2026-12-10T23:03:50.15Z"
+    },
+    {
+      "ID": 445303,
+      "GUID": "BD7E43C0-928D-4C3C-8D20-2431A51E130A",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7864,
+          "Slug": "chris-banks",
+          "FullName": "Chris Banks",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7895,
+          "Slug": "elsie-encarnacion",
+          "FullName": "Elsie Encarnación",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7801,
+          "Slug": "christopher-marte",
+          "FullName": "Christopher Marte",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 6272,
+          "Slug": "darlene-mealy",
+          "FullName": "Darlene Mealy",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7823,
+          "Slug": "chi-a-osse",
+          "FullName": "Chi A. Ossé",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7820,
+          "Slug": "lincoln-restler",
+          "FullName": "Lincoln Restler",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7816,
+          "Slug": "julie-won",
+          "FullName": "Julie Won",
+          "ValueID": 46,
+          "Value": "Medical",
+          "Sort": 140
+        }
+      ],
+      "LastModified": "2026-12-10T23:03:40.63Z"
+    },
+    {
+      "ID": 445304,
+      "GUID": "ECA05F4C-647B-401C-A8A3-72BF55201AB2",
+      "Title": "",
+      "AgendaSequence": 0,
       "MinutesSequence": 2,
       "Version": "",
-      "LastModified": "2026-11-20T17:37:33.63Z"
+      "MinutesNote": "Other Council Members Attending: Farías, Aldebol, Santosuosso and Gutiérrez",
+      "LastModified": "2026-12-10T23:02:59.777Z"
+    },
+    {
+      "ID": 445305,
+      "GUID": "53C4450D-BDE9-42B8-913D-5B0221AF17E1",
+      "Title": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79853,
+      "MatterFile": "T2026-2900",
+      "MatterName": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-10T23:04:13.72Z"
     }
   ],
   "AgendaLastPublished": "2026-11-23T16:06:38.17Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-23T16:06:38.21Z"
+  "MinutesLastPublished": "2026-12-10T23:04:22.463Z",
+  "LastModified": "2026-12-10T23:04:22.573Z"
 }

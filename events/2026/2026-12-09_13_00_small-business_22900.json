@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22900_A_Committee_on_Small_Business_26-12-09_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22900_M_Committee_on_Small_Business_26-12-09_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Veterans",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-2_261209-130212.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22900&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,39 +21,146 @@
       "GUID": "4D649286-1FBF-4D20-B90D-1CDC4A4B830B",
       "Title": "Oversight - Supporting Veteran Entrepreneurship.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 2,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79829,
       "MatterFile": "T2026-2876",
       "MatterName": "Oversight - Supporting Veteran Entrepreneurship.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-18T18:34:57.467Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-09T21:15:45.357Z"
     },
     {
       "ID": 444574,
       "GUID": "AEE40830-D39B-43CC-8727-650748EAE7DD",
       "Title": "Jointly with the Committee on Veterans",
       "AgendaSequence": 3,
-      "MinutesSequence": 3,
+      "MinutesSequence": 6,
       "Version": "",
-      "LastModified": "2026-11-18T17:12:05.197Z"
+      "LastModified": "2026-12-09T21:15:59.86Z"
     },
     {
       "ID": 444575,
       "GUID": "BA99203C-3FB5-429E-94F3-8D15349FAA50",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
+      "MinutesSequence": 4,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
       "MatterID": 78897,
       "MatterFile": "Int 0916-2026",
       "MatterName": "Waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors.",
       "MatterType": "Introduction",
-      "LastModified": "2026-11-18T17:12:15.15Z"
+      "LastModified": "2026-12-09T21:16:17.957Z"
+    },
+    {
+      "ID": 445263,
+      "GUID": "0B76FCFA-125F-4523-9367-23AFF4811F16",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7898,
+          "Slug": "shanel-thomas-henry",
+          "FullName": "Shanel Thomas-Henry",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7796,
+          "Slug": "selvena-n-brooks-powers",
+          "FullName": "Selvena N. Brooks-Powers",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7826,
+          "Slug": "shahana-k-hanif",
+          "FullName": "Shahana K. Hanif",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7894,
+          "Slug": "virginia-maloney",
+          "FullName": "Virginia Maloney",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7887,
+          "Slug": "frank-morano",
+          "FullName": "Frank Morano",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7866,
+          "Slug": "yusef-salaam",
+          "FullName": "Yusef Salaam",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7901,
+          "Slug": "kayla-santosuosso",
+          "FullName": "Kayla Santosuosso",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 140
+        }
+      ],
+      "LastModified": "2026-12-09T21:15:31.8Z"
+    },
+    {
+      "ID": 445264,
+      "GUID": "6317AC93-C7C6-4FC3-854F-5D3E0B8896B4",
+      "Title": "Oversight - Supporting Veteran Entrepreneurship.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 3,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79829,
+      "MatterFile": "T2026-2876",
+      "MatterName": "Oversight - Supporting Veteran Entrepreneurship.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-09T21:15:53.79Z"
+    },
+    {
+      "ID": 445265,
+      "GUID": "3A6405F2-3FFE-4E26-B6A6-EE52B4BF0680",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
+      "AgendaSequence": 0,
+      "MinutesSequence": 5,
+      "Version": "*",
+      "ActionID": 17,
+      "ActionName": "Laid Over by Committee",
+      "ActionText": "This Introduction was Laid Over by Committee",
+      "MatterID": 78897,
+      "MatterFile": "Int 0916-2026",
+      "MatterName": "Waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-09T21:16:40.683Z"
     }
   ],
   "AgendaLastPublished": "2026-11-18T18:35:04.73Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-18T18:35:04.81Z"
+  "MinutesLastPublished": "2026-12-09T21:16:46.893Z",
+  "LastModified": "2026-12-09T21:16:46.943Z"
 }

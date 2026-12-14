@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22866_A_Committee_on_Civil_Service_and_Labor_26-12-10_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22866_M_Committee_on_Civil_Service_and_Labor_26-12-10_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Children and Youth and the Committee on Workforce Development",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-3_261210-110929.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22866&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,53 +21,221 @@
       "GUID": "78912548-D723-44B0-B9AD-D0F77715DA5D",
       "Title": "Oversight - Youth Workforce Development.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79779,
       "MatterFile": "T2026-2826",
       "MatterName": "Oversight - Youth Workforce Development.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-12-04T18:07:29.51Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T19:18:12.563Z"
     },
     {
       "ID": 444214,
       "GUID": "A428FA83-0C70-48BA-AC87-B5FB6F1534A3",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
-      "Version": "A",
+      "MinutesSequence": 5,
+      "Version": "*",
       "AgendaNote": "Proposed Int. No. 1121-A",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
       "MatterID": 79315,
       "MatterFile": "Int 1121-2026",
       "MatterName": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
       "MatterType": "Introduction",
-      "LastModified": "2026-11-24T14:38:03.707Z"
+      "LastModified": "2026-12-11T19:19:21.21Z"
     },
     {
       "ID": 444218,
       "GUID": "5FF22894-CA87-4E87-8937-B5EB0778BF1B",
       "Title": "Jointly with the Committee on Children and Youth and the Committee on Workforce Development",
       "AgendaSequence": 4,
-      "MinutesSequence": 4,
+      "MinutesSequence": 11,
       "Version": "",
-      "LastModified": "2026-12-04T18:06:14.95Z"
+      "LastModified": "2026-12-11T19:20:13.313Z"
     },
     {
       "ID": 444787,
       "GUID": "A0322609-42D9-4A58-A7CE-A3BB962CBFBC",
       "Title": "Resolution calling on the New York State Assembly to pass, and for the Governor to sign, A.9646A, whose companion bill S.9113A, has already been passed by the New York State Senate, to establish an insurance risk pool ensuring foster care agencies can obtain the required liability insurance to provide assistance with rapidly rising insurance costs, and, to update the State reimbursement rates to better reflect current insurance expenses, and to create the voluntary foster care agency insurance bridge fund",
       "AgendaSequence": 3,
-      "MinutesSequence": 3,
+      "MinutesSequence": 9,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Resolution was Hearing Held by Committee",
       "MatterID": 79699,
       "MatterFile": "Res 0717-2026",
       "MatterName": "Establish an insurance risk pool ensuring foster care agencies can obtain the required liability insurance to provide assistance with rapidly rising insurance costs and, to update the State reimbursement rates (A.9646A/ S.9113A).",
       "MatterType": "Resolution",
-      "LastModified": "2026-11-24T14:38:18.69Z"
+      "LastModified": "2026-12-11T19:20:23.367Z"
+    },
+    {
+      "ID": 445359,
+      "GUID": "2C79FE74-BB27-4AC0-8AB6-336D13899B2D",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7896,
+          "Slug": "shirley-aldebol",
+          "FullName": "Shirley Aldebol",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7813,
+          "Slug": "tiffany-l-caban",
+          "FullName": "Tiffany L. Cabán",
+          "ValueID": 46,
+          "Value": "Medical",
+          "Sort": 40
+        },
+        {
+          "ID": 5273,
+          "Slug": "james-f-gennaro",
+          "FullName": "James F. Gennaro",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7899,
+          "Slug": "ty-hankerson",
+          "FullName": "Ty Hankerson",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7822,
+          "Slug": "crystal-hudson",
+          "FullName": "Crystal Hudson",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7887,
+          "Slug": "frank-morano",
+          "FullName": "Frank Morano",
+          "ValueID": 66,
+          "Value": "Parental ",
+          "Sort": 120
+        },
+        {
+          "ID": 7829,
+          "Slug": "mercedes-narcisse",
+          "FullName": "Mercedes Narcisse",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 140
+        }
+      ],
+      "LastModified": "2026-12-11T19:17:55.14Z"
+    },
+    {
+      "ID": 445360,
+      "GUID": "8C765DED-70BA-47BE-B788-218353DFB490",
+      "Title": "",
+      "AgendaSequence": 0,
+      "MinutesSequence": 2,
+      "Version": "",
+      "MinutesNote": "Other Council Members Attending: Stevens, Won, Joseph, Wong, Felder, Ossé, Williams and Hanif",
+      "LastModified": "2026-12-11T19:17:10.183Z"
+    },
+    {
+      "ID": 445361,
+      "GUID": "2B4DD798-91DF-4C72-B316-464EE77E04B8",
+      "Title": "Oversight - Youth Workforce Development.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79779,
+      "MatterFile": "T2026-2826",
+      "MatterName": "Oversight - Youth Workforce Development.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T19:18:20.343Z"
+    },
+    {
+      "ID": 445362,
+      "GUID": "8D324099-A820-4D33-ACF3-8030D3107E9C",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
+      "AgendaSequence": 0,
+      "MinutesSequence": 8,
+      "Version": "A",
+      "ActionID": 17,
+      "ActionName": "Laid Over by Committee",
+      "ActionText": "This Introduction was Laid Over by Committee",
+      "MatterID": 79315,
+      "MatterFile": "Int 1121-2026",
+      "MatterName": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T19:20:08.64Z"
+    },
+    {
+      "ID": 445363,
+      "GUID": "BEA27258-EB64-49F0-8EBF-CFD2281465C5",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
+      "AgendaSequence": 0,
+      "MinutesSequence": 6,
+      "Version": "*",
+      "ActionID": 5001,
+      "ActionName": "Amendment Proposed by Comm",
+      "ActionText": "This Introduction was Amendment Proposed by Comm",
+      "MatterID": 79315,
+      "MatterFile": "Int 1121-2026",
+      "MatterName": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T19:19:35.04Z"
+    },
+    {
+      "ID": 445364,
+      "GUID": "17D37558-9496-408F-912D-A6860EE02B86",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
+      "AgendaSequence": 0,
+      "MinutesSequence": 7,
+      "Version": "*",
+      "ActionID": 33,
+      "ActionName": "Amended by Committee",
+      "ActionText": "This Introduction was Amended by Committee",
+      "MatterID": 79315,
+      "MatterFile": "Int 1121-2026",
+      "MatterName": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T19:19:52.9Z"
+    },
+    {
+      "ID": 445365,
+      "GUID": "49E369CE-75EC-47CA-B4D0-A774F182393C",
+      "Title": "Resolution calling on the New York State Assembly to pass, and for the Governor to sign, A.9646A, whose companion bill S.9113A, has already been passed by the New York State Senate, to establish an insurance risk pool ensuring foster care agencies can obtain the required liability insurance to provide assistance with rapidly rising insurance costs, and, to update the State reimbursement rates to better reflect current insurance expenses, and to create the voluntary foster care agency insurance bridge fund",
+      "AgendaSequence": 0,
+      "MinutesSequence": 10,
+      "Version": "*",
+      "ActionID": 17,
+      "ActionName": "Laid Over by Committee",
+      "ActionText": "This Resolution was Laid Over by Committee",
+      "MatterID": 79699,
+      "MatterFile": "Res 0717-2026",
+      "MatterName": "Establish an insurance risk pool ensuring foster care agencies can obtain the required liability insurance to provide assistance with rapidly rising insurance costs and, to update the State reimbursement rates (A.9646A/ S.9113A).",
+      "MatterType": "Resolution",
+      "LastModified": "2026-12-11T19:20:56.31Z"
     }
   ],
   "AgendaLastPublished": "2026-12-04T18:07:34.687Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-12-04T18:07:34.717Z"
+  "MinutesLastPublished": "2026-12-11T19:21:03.277Z",
+  "LastModified": "2026-12-11T19:21:03.307Z"
 }

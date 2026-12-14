@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22906_A_Committee_on_Transportation_and_Infrastructure_26-12-10_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22906_M_Committee_on_Transportation_and_Infrastructure_26-12-10_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Public Safety",
+  "Media": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-PV-CH-CHA_261210-101423.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22906&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,52 +21,233 @@
       "GUID": "B40A361B-0C10-4B80-B24C-4E1E01B1AE71",
       "Title": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79787,
       "MatterFile": "T2026-2834",
       "MatterName": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-24T15:48:59.613Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T00:49:06.97Z"
     },
     {
       "ID": 444795,
       "GUID": "ADC0564F-723C-44DE-A605-4E8850406AF6",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to resources for victims of motor vehicle collisions",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
+      "MinutesSequence": 5,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
       "MatterID": 77848,
       "MatterFile": "Int 0334-2026",
       "MatterName": "Resources for victims of motor vehicle collisions.",
       "MatterType": "Introduction",
-      "LastModified": "2026-11-24T15:48:12.01Z"
+      "LastModified": "2026-12-11T00:49:06.97Z"
     },
     {
       "ID": 444796,
       "GUID": "6EC15512-5B94-496C-86F0-4073579D1DF2",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes",
       "AgendaSequence": 3,
-      "MinutesSequence": 3,
+      "MinutesSequence": 0,
       "Version": "*",
       "MatterID": 77468,
       "MatterFile": "Int 0528-2026",
       "MatterName": "Increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes.",
       "MatterType": "Introduction",
-      "LastModified": "2026-11-24T15:48:36.623Z"
+      "LastModified": "2026-12-11T00:49:06.933Z"
     },
     {
       "ID": 444797,
       "GUID": "82D707A2-C597-44B3-AB4B-98EE26585B38",
       "Title": "Jointly with the Committee on Public Safety",
       "AgendaSequence": 4,
-      "MinutesSequence": 4,
+      "MinutesSequence": 9,
       "Version": "",
-      "LastModified": "2026-11-24T15:48:33.72Z"
+      "LastModified": "2026-12-11T00:49:06.973Z"
+    },
+    {
+      "ID": 445318,
+      "GUID": "D75E4F23-DF1E-4DEA-A68C-76E3112D70C8",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7804,
+          "Slug": "shaun-abreu",
+          "FullName": "Shaun Abreu",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7796,
+          "Slug": "selvena-n-brooks-powers",
+          "FullName": "Selvena N. Brooks-Powers",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 27
+        },
+        {
+          "ID": 7799,
+          "Slug": "eric-dinowitz",
+          "FullName": "Eric Dinowitz",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 33
+        },
+        {
+          "ID": 7826,
+          "Slug": "shahana-k-hanif",
+          "FullName": "Shahana K. Hanif",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7815,
+          "Slug": "shekar-krishnan",
+          "FullName": "Shekar Krishnan",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7785,
+          "Slug": "farah-n-louis",
+          "FullName": "Farah N. Louis",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7801,
+          "Slug": "christopher-marte",
+          "FullName": "Christopher Marte",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7897,
+          "Slug": "justin-e-sanchez",
+          "FullName": "Justin E. Sanchez",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7808,
+          "Slug": "pierina-ana-sanchez",
+          "FullName": "Pierina Ana Sanchez",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 140
+        },
+        {
+          "ID": 7816,
+          "Slug": "julie-won",
+          "FullName": "Julie Won",
+          "ValueID": 46,
+          "Value": "Medical",
+          "Sort": 160
+        },
+        {
+          "ID": 7900,
+          "Slug": "phil-wong",
+          "FullName": "Phil Wong",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 180
+        }
+      ],
+      "LastModified": "2026-12-11T00:49:06.967Z"
+    },
+    {
+      "ID": 445319,
+      "GUID": "E6494A8D-3A41-4D11-B2ED-FFBBE49B9789",
+      "Title": "",
+      "AgendaSequence": 0,
+      "MinutesSequence": 2,
+      "Version": "",
+      "MinutesNote": "Other Council Members Attending: Feliz, Schulman, Nurse, De La Rosa, Narcisse, Hanks, Hankerson, Santosuosso, Banks and Ariola ",
+      "LastModified": "2026-12-11T00:49:06.967Z"
+    },
+    {
+      "ID": 445320,
+      "GUID": "AC4BCA32-2FC8-44CA-BDD3-D3F4A51A84CB",
+      "Title": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79787,
+      "MatterFile": "T2026-2834",
+      "MatterName": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-11T00:49:06.97Z"
+    },
+    {
+      "ID": 445321,
+      "GUID": "D2C76D1D-8F80-422C-95E4-B05279DB94DE",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to resources for victims of motor vehicle collisions",
+      "AgendaSequence": 0,
+      "MinutesSequence": 6,
+      "Version": "*",
+      "ActionID": 17,
+      "ActionName": "Laid Over by Committee",
+      "ActionText": "This Introduction was Laid Over by Committee",
+      "MatterID": 77848,
+      "MatterFile": "Int 0334-2026",
+      "MatterName": "Resources for victims of motor vehicle collisions.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T00:49:06.97Z"
+    },
+    {
+      "ID": 445322,
+      "GUID": "21EE7B8B-20C8-4B76-B927-13BF5416EF67",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes",
+      "AgendaSequence": 0,
+      "MinutesSequence": 7,
+      "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
+      "MatterID": 77468,
+      "MatterFile": "Int 0528-2026",
+      "MatterName": "Increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T00:49:32.967Z"
+    },
+    {
+      "ID": 445323,
+      "GUID": "2C0F29D4-57B4-4EFA-80BA-828929D6225D",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes",
+      "AgendaSequence": 0,
+      "MinutesSequence": 8,
+      "Version": "*",
+      "ActionID": 17,
+      "ActionName": "Laid Over by Committee",
+      "ActionText": "This Introduction was Laid Over by Committee",
+      "MatterID": 77468,
+      "MatterFile": "Int 0528-2026",
+      "MatterName": "Increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-11T00:49:06.973Z"
     }
   ],
   "AgendaLastPublished": "2026-11-24T15:49:04.31Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-24T15:49:04.357Z"
+  "MinutesLastPublished": "2026-12-11T00:50:28.037Z",
+  "LastModified": "2026-12-11T00:50:28.177Z"
 }
