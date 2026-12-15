@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22909_A_Committee_on_Oversight_and_Investigations_26-12-14_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22909_M_Committee_on_Oversight_and_Investigations_26-12-14_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on Consumer and Worker Protection",
+  "VideoPath": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-PV-CH-CHA_261214-131000.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22909&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,68 +21,223 @@
       "GUID": "A56D1361-988F-4EBD-BF68-E6FB8113D5B7",
       "Title": "Oversight - The Costs of Prediction Markets.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79869,
       "MatterFile": "T2026-2916",
       "MatterName": "Oversight - The Costs of Prediction Markets.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-30T22:23:48.11Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-15T00:08:22.13Z"
     },
     {
       "ID": 444802,
       "GUID": "38817D01-EFD1-4BA7-8170-0AD52A4E1019",
       "Title": "Jointly with the Committee on Consumer and Worker Protection ",
       "AgendaSequence": 5,
-      "MinutesSequence": 5,
+      "MinutesSequence": 11,
       "Version": "",
-      "LastModified": "2026-12-08T13:37:21.56Z"
+      "LastModified": "2026-12-15T00:09:23.42Z"
     },
     {
       "ID": 445203,
       "GUID": "7B0B6C73-5699-4BE7-A86E-4ACD8C9EBE7B",
       "Title": "A Local Law in relation to a public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
+      "MinutesSequence": 5,
       "Version": "*",
       "AgendaNote": "Preconsidered",
+      "ActionID": 15,
+      "ActionName": "Hearing on P-C Item by Comm",
+      "ActionText": "This Introduction was Hearing on P-C Item by Comm",
       "MatterID": 79929,
       "MatterFile": "T2026-2976",
       "MatterName": "A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.",
       "MatterType": "Introduction",
-      "LastModified": "2026-12-11T19:33:30.703Z"
+      "LastModified": "2026-12-15T00:08:46.223Z"
     },
     {
       "ID": 445204,
       "GUID": "3AD14A8E-EA60-4A0F-B4D0-FF9A7183A1EA",
       "Title": "A Local Law in relation to requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading",
       "AgendaSequence": 3,
-      "MinutesSequence": 3,
+      "MinutesSequence": 7,
       "Version": "*",
       "AgendaNote": "Preconsidered",
+      "ActionID": 15,
+      "ActionName": "Hearing on P-C Item by Comm",
+      "ActionText": "This Introduction was Hearing on P-C Item by Comm",
       "MatterID": 79930,
       "MatterFile": "T2026-2977",
       "MatterName": "Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.",
       "MatterType": "Introduction",
-      "LastModified": "2026-12-08T13:37:29.373Z"
+      "LastModified": "2026-12-15T00:09:08.927Z"
     },
     {
       "ID": 445205,
       "GUID": "4113C8E0-37E1-43D6-AF95-660CC964E993",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices",
       "AgendaSequence": 4,
-      "MinutesSequence": 4,
+      "MinutesSequence": 9,
       "Version": "*",
       "AgendaNote": "Preconsidered",
+      "ActionID": 15,
+      "ActionName": "Hearing on P-C Item by Comm",
+      "ActionText": "This Introduction was Hearing on P-C Item by Comm",
       "MatterID": 79934,
       "MatterFile": "T2026-2981",
       "MatterName": "Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.",
       "MatterType": "Introduction",
-      "LastModified": "2026-12-08T13:37:26.16Z"
+      "LastModified": "2026-12-15T00:09:34.057Z"
+    },
+    {
+      "ID": 445402,
+      "GUID": "87860184-EC60-435E-99F9-5F71262FC1A3",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7815,
+          "Slug": "shekar-krishnan",
+          "FullName": "Shekar Krishnan",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7833,
+          "Slug": "david-m-carr",
+          "FullName": "David M. Carr",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7814,
+          "Slug": "linda-lee",
+          "FullName": "Linda Lee",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7794,
+          "Slug": "kevin-c-riley",
+          "FullName": "Kevin C. Riley",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7812,
+          "Slug": "sandra-ung",
+          "FullName": "Sandra Ung",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7817,
+          "Slug": "nantasha-m-williams",
+          "FullName": "Nantasha M. Williams",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7867,
+          "Slug": "susan-zhuang",
+          "FullName": "Susan Zhuang",
+          "ValueID": 43,
+          "Value": "Conflict",
+          "Sort": 140
+        }
+      ],
+      "LastModified": "2026-12-15T00:08:06.607Z"
+    },
+    {
+      "ID": 445403,
+      "GUID": "C6CD4E45-889F-4071-B499-BA2AE35D9C5D",
+      "Title": "",
+      "AgendaSequence": 0,
+      "MinutesSequence": 2,
+      "Version": "",
+      "MinutesNote": "Other Council Members Attending: Epstein, Ossé, Wong, Maloney, De La Rosa, Thomas-Henry, Wilson, Ariola, Stevens and Speaker Menin",
+      "LastModified": "2026-12-15T00:07:37.74Z"
+    },
+    {
+      "ID": 445404,
+      "GUID": "C4EC3AC6-D56D-49F4-8C2F-B369C95B62A2",
+      "Title": "Oversight - The Costs of Prediction Markets.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79869,
+      "MatterFile": "T2026-2916",
+      "MatterName": "Oversight - The Costs of Prediction Markets.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-15T00:08:30.33Z"
+    },
+    {
+      "ID": 445405,
+      "GUID": "7EAFEF53-B37B-4BC8-A715-E0B5D21EFBC5",
+      "Title": "A Local Law in relation to a public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof",
+      "AgendaSequence": 0,
+      "MinutesSequence": 6,
+      "Version": "*",
+      "ActionID": 5018,
+      "ActionName": "P-C Item Laid Over by Comm",
+      "ActionText": "This Introduction was P-C Item Laid Over by Comm",
+      "MatterID": 79929,
+      "MatterFile": "T2026-2976",
+      "MatterName": "A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-15T00:08:55.8Z"
+    },
+    {
+      "ID": 445406,
+      "GUID": "0AAB9EF9-A334-4E5B-AF8A-22EE9762D038",
+      "Title": "A Local Law in relation to requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading",
+      "AgendaSequence": 0,
+      "MinutesSequence": 8,
+      "Version": "*",
+      "ActionID": 5018,
+      "ActionName": "P-C Item Laid Over by Comm",
+      "ActionText": "This Introduction was P-C Item Laid Over by Comm",
+      "MatterID": 79930,
+      "MatterFile": "T2026-2977",
+      "MatterName": "Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-15T00:09:19.21Z"
+    },
+    {
+      "ID": 445407,
+      "GUID": "48E2C763-4FAB-4136-BED3-FC47315E5C4F",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices",
+      "AgendaSequence": 0,
+      "MinutesSequence": 10,
+      "Version": "*",
+      "ActionID": 5018,
+      "ActionName": "P-C Item Laid Over by Comm",
+      "ActionText": "This Introduction was P-C Item Laid Over by Comm",
+      "MatterID": 79934,
+      "MatterFile": "T2026-2981",
+      "MatterName": "Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-15T00:09:47.86Z"
     }
   ],
   "AgendaLastPublished": "2026-12-08T13:37:39.37Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-12-14T18:10:01.797Z"
+  "MinutesLastPublished": "2026-12-15T00:09:55.98Z",
+  "LastModified": "2026-12-15T00:09:56.167Z"
 }

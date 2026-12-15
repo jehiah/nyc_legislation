@@ -8,9 +8,10 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22833_A_Committee_on_Aging_26-12-14_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22833_M_Committee_on_Aging_26-12-14_Meeting_Minutes.pdf",
   "Comment": "Jointly with the Committee on General Welfare",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22833&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
@@ -19,26 +20,124 @@
       "GUID": "9B6DEE5F-A023-4919-9EC0-CF9A0657C710",
       "Title": "Jointly with the Committee on General Welfare",
       "AgendaSequence": 2,
-      "MinutesSequence": 2,
+      "MinutesSequence": 5,
       "Version": "",
-      "LastModified": "2026-11-02T16:54:30.507Z"
+      "LastModified": "2026-12-15T00:16:33.623Z"
     },
     {
       "ID": 443848,
       "GUID": "03EE3CE0-31AE-4C61-A56A-19FEAF0AD361",
       "Title": "Oversight -  Addressing New York City’s Aging Homeless Population.",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Oversight was Hearing Held by Committee",
       "MatterID": 79695,
       "MatterFile": "T2026-2742",
       "MatterName": "Oversight -  Addressing New York City’s Aging Homeless Population.",
       "MatterType": "Oversight",
-      "MatterStatus": "Committee",
-      "LastModified": "2026-11-02T16:57:29.28Z"
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-15T00:16:45.493Z"
+    },
+    {
+      "ID": 445408,
+      "GUID": "4C5EEF1E-F2ED-4103-8A8C-1DE97C6A7220",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7867,
+          "Slug": "susan-zhuang",
+          "FullName": "Susan Zhuang",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 20
+        },
+        {
+          "ID": 7896,
+          "Slug": "shirley-aldebol",
+          "FullName": "Shirley Aldebol",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 5259,
+          "Slug": "gale-a-brewer",
+          "FullName": "Gale A. Brewer",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7799,
+          "Slug": "eric-dinowitz",
+          "FullName": "Eric Dinowitz",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 100
+        },
+        {
+          "ID": 7822,
+          "Slug": "crystal-hudson",
+          "FullName": "Crystal Hudson",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 6272,
+          "Slug": "darlene-mealy",
+          "FullName": "Darlene Mealy",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 140
+        },
+        {
+          "ID": 7818,
+          "Slug": "lynn-c-schulman",
+          "FullName": "Lynn C. Schulman",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 160
+        }
+      ],
+      "LastModified": "2026-12-15T00:16:23.017Z"
+    },
+    {
+      "ID": 445409,
+      "GUID": "C568C16A-0864-4372-BE25-35E36DB63B98",
+      "Title": "",
+      "AgendaSequence": 0,
+      "MinutesSequence": 2,
+      "Version": "",
+      "MinutesNote": "Other Council Members Attending: Avilés, Morano, Joseph, Nurse, Ung and Wilson",
+      "LastModified": "2026-12-15T00:14:27.507Z"
+    },
+    {
+      "ID": 445410,
+      "GUID": "A56F54E1-CBEA-4018-90B8-5F06434DF62A",
+      "Title": "Oversight -  Addressing New York City’s Aging Homeless Population.",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5031,
+      "ActionName": "Filed, by Committee",
+      "ActionText": "This Oversight was Filed, by Committee",
+      "MatterID": 79695,
+      "MatterFile": "T2026-2742",
+      "MatterName": "Oversight -  Addressing New York City’s Aging Homeless Population.",
+      "MatterType": "Oversight",
+      "MatterStatus": "Filed",
+      "LastModified": "2026-12-15T00:17:01.02Z"
     }
   ],
   "AgendaLastPublished": "2026-11-02T16:57:34.087Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-11-02T16:57:34.15Z"
+  "MinutesLastPublished": "2026-12-15T00:17:09.35Z",
+  "LastModified": "2026-12-15T00:17:09.427Z"
 }
