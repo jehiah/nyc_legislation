@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22941_A_Committee_on_Consumer_and_Worker_Protection_26-12-17_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22941_M_Committee_on_Consumer_and_Worker_Protection_26-12-17_Meeting_Minutes.pdf",
   "Comment": "VOTE*",
+  "VideoPath": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-2_261217-103602.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22941&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,18 +21,181 @@
       "GUID": "58572906-793F-4765-BD94-176AFFB039CE",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the licensing of last-mile facility operators",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 3,
       "Version": "*",
       "AgendaNote": "Proposed Int. No. 518-A",
       "MinutesNote": "Proposed Int. No. 518-A",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
       "MatterID": 77999,
       "MatterFile": "Int 0518-2026",
       "MatterName": "Requiring the licensing of last-mile facility operators.",
       "MatterType": "Introduction",
-      "LastModified": "2026-12-14T14:50:18.79Z"
+      "LastModified": "2026-12-17T16:11:05.683Z"
+    },
+    {
+      "ID": 445669,
+      "GUID": "0FAA6DAD-033E-44F0-81CE-31BF22941AEA",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7893,
+          "Slug": "harvey-d-epstein",
+          "FullName": "Harvey D. Epstein",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 20
+        },
+        {
+          "ID": 7896,
+          "Slug": "shirley-aldebol",
+          "FullName": "Shirley Aldebol",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 40
+        },
+        {
+          "ID": 7819,
+          "Slug": "joann-ariola",
+          "FullName": "Joann Ariola",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7864,
+          "Slug": "chris-banks",
+          "FullName": "Chris Banks",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 5259,
+          "Slug": "gale-a-brewer",
+          "FullName": "Gale A. Brewer",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        },
+        {
+          "ID": 7806,
+          "Slug": "carmen-n-de-la-rosa",
+          "FullName": "Carmen N. De La Rosa",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 120
+        },
+        {
+          "ID": 7832,
+          "Slug": "kamillah-hanks",
+          "FullName": "Kamillah Hanks",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 140
+        },
+        {
+          "ID": 7815,
+          "Slug": "shekar-krishnan",
+          "FullName": "Shekar Krishnan",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 160
+        },
+        {
+          "ID": 7823,
+          "Slug": "chi-a-osse",
+          "FullName": "Chi A. Ossé",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 180
+        },
+        {
+          "ID": 7818,
+          "Slug": "lynn-c-schulman",
+          "FullName": "Lynn C. Schulman",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 200
+        },
+        {
+          "ID": 7874,
+          "Slug": "carl-wilson",
+          "FullName": "Carl Wilson",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 220
+        }
+      ],
+      "LastModified": "2026-12-17T16:10:46.99Z"
+    },
+    {
+      "ID": 445670,
+      "GUID": "B9B25348-3801-4687-9984-7F0AF75D5275",
+      "Title": "",
+      "AgendaSequence": 0,
+      "MinutesSequence": 2,
+      "Version": "",
+      "MinutesNote": "Other Council Members Attending: Cabán, Hudson and Mealy",
+      "LastModified": "2026-12-17T16:10:41.613Z"
+    },
+    {
+      "ID": 445671,
+      "GUID": "9782755C-F4AD-4A83-8B45-FE2B3C936BA1",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the licensing of last-mile facility operators",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 5001,
+      "ActionName": "Amendment Proposed by Comm",
+      "ActionText": "This Introduction was Amendment Proposed by Comm",
+      "MatterID": 77999,
+      "MatterFile": "Int 0518-2026",
+      "MatterName": "Requiring the licensing of last-mile facility operators.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:11:11.773Z"
+    },
+    {
+      "ID": 445672,
+      "GUID": "89006AF6-C208-43EE-9019-80A544E041D0",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the licensing of last-mile facility operators",
+      "AgendaSequence": 0,
+      "MinutesSequence": 5,
+      "Version": "*",
+      "ActionID": 33,
+      "ActionName": "Amended by Committee",
+      "ActionText": "This Introduction was Amended by Committee",
+      "MatterID": 77999,
+      "MatterFile": "Int 0518-2026",
+      "MatterName": "Requiring the licensing of last-mile facility operators.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:11:17.09Z"
+    },
+    {
+      "ID": 445673,
+      "GUID": "C0B24584-2ACC-4552-AD14-F3C1AC772CEE",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the licensing of last-mile facility operators",
+      "AgendaSequence": 0,
+      "MinutesSequence": 6,
+      "Version": "A",
+      "ActionID": 32,
+      "ActionName": "Approved by Committee",
+      "ActionText": "A motion was made that this Introduction be Approved by Committee approved by Roll Call.",
+      "PassedFlag": 1,
+      "PassedFlagName": "Pass",
+      "MatterID": 77999,
+      "MatterFile": "Int 0518-2026",
+      "MatterName": "Requiring the licensing of last-mile facility operators.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:11:33.51Z"
     }
   ],
   "AgendaLastPublished": "2026-12-14T14:50:24.597Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-12-14T14:50:24.673Z"
+  "MinutesLastPublished": "2026-12-17T16:11:38.53Z",
+  "LastModified": "2026-12-17T16:11:38.623Z"
 }

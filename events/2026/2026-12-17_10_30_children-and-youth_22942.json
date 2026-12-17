@@ -8,10 +8,12 @@
   "VideoStatus": "Public",
   "AgendaStatusID": 2,
   "AgendaStatusName": "Final",
-  "MinutesStatusID": 1,
-  "MinutesStatusName": "Draft",
+  "MinutesStatusID": 2,
+  "MinutesStatusName": "Final",
   "AgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22942_A_Committee_on_Children_and_Youth_26-12-17_Committee_Agenda.pdf",
+  "MinutesFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22942_M_Committee_on_Children_and_Youth_26-12-17_Meeting_Minutes.pdf",
   "Comment": "VOTE*",
+  "VideoPath": "https://councilnyc.viebit.com/vod/?s=true&v=NYCC-250-8-1_261217-110112.mp4",
   "InSiteURL": "https://legistar.council.nyc.gov/MeetingDetail.aspx?LEGID=22942&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
   "Items": [
     {
@@ -19,18 +21,123 @@
       "GUID": "991B115B-05B4-431D-8A6E-B253083316AE",
       "Title": "A Local Law to amend the administrative code of the city of New York, in relation to creating internship, employment, and credit-bearing opportunities in the early childhood education sector",
       "AgendaSequence": 1,
-      "MinutesSequence": 1,
+      "MinutesSequence": 2,
       "Version": "*",
       "AgendaNote": "Proposed Int. No. 801-A",
       "MinutesNote": "Proposed Int. No. 801-A",
+      "ActionID": 54,
+      "ActionName": "Hearing Held by Committee",
+      "ActionText": "This Introduction was Hearing Held by Committee",
       "MatterID": 78525,
       "MatterFile": "Int 0801-2026",
       "MatterName": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
       "MatterType": "Introduction",
-      "LastModified": "2026-12-14T20:40:36.143Z"
+      "LastModified": "2026-12-17T16:28:24.03Z"
+    },
+    {
+      "ID": 445684,
+      "GUID": "FB10C866-13BF-495F-BA5A-50C49C7EB18A",
+      "Title": "Roll Call",
+      "AgendaSequence": 0,
+      "MinutesSequence": 1,
+      "Version": "",
+      "RollCallFlag": 1,
+      "RollCall": [
+        {
+          "ID": 7809,
+          "Slug": "althea-v-stevens",
+          "FullName": "Althea V.  Stevens",
+          "ValueID": 16,
+          "Value": "Absent",
+          "Sort": 20
+        },
+        {
+          "ID": 5289,
+          "Slug": "simcha-felder",
+          "FullName": "Simcha Felder",
+          "ValueID": 46,
+          "Value": "Medical",
+          "Sort": 40
+        },
+        {
+          "ID": 7827,
+          "Slug": "rita-c-joseph",
+          "FullName": "Rita C. Joseph",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 60
+        },
+        {
+          "ID": 7823,
+          "Slug": "chi-a-osse",
+          "FullName": "Chi A. Ossé",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 80
+        },
+        {
+          "ID": 7817,
+          "Slug": "nantasha-m-williams",
+          "FullName": "Nantasha M. Williams",
+          "ValueID": 13,
+          "Value": "Present",
+          "Sort": 100
+        }
+      ],
+      "LastModified": "2026-12-17T16:28:05.93Z"
+    },
+    {
+      "ID": 445685,
+      "GUID": "C8DF6BD8-65BB-4E3C-85D5-2B99257F447E",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to creating internship, employment, and credit-bearing opportunities in the early childhood education sector",
+      "AgendaSequence": 0,
+      "MinutesSequence": 3,
+      "Version": "*",
+      "ActionID": 5001,
+      "ActionName": "Amendment Proposed by Comm",
+      "ActionText": "This Introduction was Amendment Proposed by Comm",
+      "MatterID": 78525,
+      "MatterFile": "Int 0801-2026",
+      "MatterName": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:28:32.807Z"
+    },
+    {
+      "ID": 445686,
+      "GUID": "FFAAF579-8441-43A9-8578-BAFE97BB8A0B",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to creating internship, employment, and credit-bearing opportunities in the early childhood education sector",
+      "AgendaSequence": 0,
+      "MinutesSequence": 4,
+      "Version": "*",
+      "ActionID": 33,
+      "ActionName": "Amended by Committee",
+      "ActionText": "This Introduction was Amended by Committee",
+      "MatterID": 78525,
+      "MatterFile": "Int 0801-2026",
+      "MatterName": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:28:39.367Z"
+    },
+    {
+      "ID": 445687,
+      "GUID": "42A5871D-5257-4F82-96C9-4CFAFF0F17CA",
+      "Title": "A Local Law to amend the administrative code of the city of New York, in relation to creating internship, employment, and credit-bearing opportunities in the early childhood education sector",
+      "AgendaSequence": 0,
+      "MinutesSequence": 5,
+      "Version": "A",
+      "ActionID": 32,
+      "ActionName": "Approved by Committee",
+      "ActionText": "A motion was made that this Introduction be Approved by Committee approved by Roll Call.",
+      "PassedFlag": 1,
+      "PassedFlagName": "Pass",
+      "MatterID": 78525,
+      "MatterFile": "Int 0801-2026",
+      "MatterName": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+      "MatterType": "Introduction",
+      "LastModified": "2026-12-17T16:28:59.353Z"
     }
   ],
   "AgendaLastPublished": "2026-12-14T20:27:46.043Z",
-  "MinutesLastPublished": "0001-01-01T00:00:00Z",
-  "LastModified": "2026-12-14T20:27:46.17Z"
+  "MinutesLastPublished": "2026-12-17T16:29:04.65Z",
+  "LastModified": "2026-12-17T16:29:04.797Z"
 }
